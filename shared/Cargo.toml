@@ -1,0 +1,13 @@
+[package]
+name = "shared"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0.98"
+iroh = { workspace = true }
+iroh-n0des = { git = "https://github.com/n0-computer/iroh-n0des", branch = "b5/push-to-deploy" }
+tokio = { workspace = true }
+
+[features]
+n0des = []
